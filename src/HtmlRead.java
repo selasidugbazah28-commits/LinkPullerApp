@@ -73,7 +73,7 @@ public class HtmlRead implements ActionListener {
             }
         });
         controlPanel = new JPanel();
-
+controlPanel.setBackground(Color.GRAY);
         JPanel inputPanel = new JPanel();
         inputPanel.add(new JLabel("Input: "));
         inputPanel.add(urlField);
@@ -130,6 +130,8 @@ public class HtmlRead implements ActionListener {
                         shownLinks++;
                         ta.append(link + "\n");
                     }
+
+                    ta.setFont(new Font("Times New Roman", Font.ITALIC, 18));
                 }
             }
             reader.close();
